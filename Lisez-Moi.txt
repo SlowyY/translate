@@ -1,0 +1,5 @@
+Installation :
+--------------
+
+1. Copiez le dossier Game dans le dossier racine du jeu.
+2. Lancez le jeu, allez dans le menu Preferences, et sélectionnez la langue "Français". (Si vous ne voyez pas le choix de la langue, c'est que vous n'avez pas copié le dossier au bon endroit.)
